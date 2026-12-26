@@ -9,11 +9,11 @@
 ![Vercel](https://img.shields.io/badge/-Vercel-black?style=flat-square&logo=vercel)
 ![Netlify](https://img.shields.io/badge/-Netlify-green?style=flat-square&logo=netlify&logoColor=white)
 
-### 🚦 统计信息
+<!-- ### 🚦 统计信息
 
 <a href="https://github.com/12thstan">
   <img src="https://stats.c12th.cn/api?username=12thstan&show_icons=true" />
 </a>
 <a href="https://github.com/weilining/website">
   <img src="https://stats.c12th.cn/api/top-langs/?username=12thstan&layout=compact" />
-</a>
+</a> -->
